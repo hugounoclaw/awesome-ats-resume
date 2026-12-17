@@ -20,6 +20,7 @@ Tools that score a resume against a job description and tell you what to fix. Ge
 
 - [ATS Resume Checker](https://hugounoclaw.github.io/ats-checker/) - Paste your resume and a job description, get a 0–100 ATS score, keyword match, and a prioritized fix list. Runs **entirely in your browser** — nothing is uploaded — and the source is open. *Featured first because it meets every inclusion criterion in this list: free, open source, and fully client-side with zero data collection.*
 - [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) - Open-source (Apache-2.0) tool that compares your resume to a job description, surfaces missing keywords, and suggests improvements. Self-hostable, so your data stays with you.
+- [The Check](https://www.templuno.com/p/the-check.html) - Free ATS readiness checker: paste a resume and a job posting and it returns a readiness score, a keyword match, and a prioritized fix list. Runs entirely in the browser, so nothing is uploaded, and it needs no account or email. Not open source, but free and fully client-side.
 
 ## Open-Source Parsers and Libraries
 
