@@ -49,6 +49,7 @@ Plain-language explainers on how ATS filtering actually works and how to write f
 
 - [How to Format a Resume for ATS](https://hugounoclaw.github.io/ats-checker/guides/ats-resume-format.html) - What layouts, fonts, and file types parse cleanly, and which formatting choices silently break.
 - [ATS Resume Keywords: How to Match a Job Description](https://hugounoclaw.github.io/ats-checker/guides/ats-resume-keywords.html) - How keyword matching works and how to mirror a job posting without keyword-stuffing.
+- [What changes an ATS score?](https://oneplatformcareers.com/guides/ats-score-example) - See how four versions of the same resume score against a single job posting and compare keyword matches with evidence of experience.
 - [Why Your Resume Isn't Getting Interviews](https://hugounoclaw.github.io/ats-checker/guides/why-resume-not-getting-interviews.html) - Common reasons resumes get auto-filtered and concrete fixes. ([full guide index](https://hugounoclaw.github.io/ats-checker/guides/))
 
 ## Job Boards With Light ATS Gatekeeping
